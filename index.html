@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Nurcan'a Özel</title>
+<style>
+body{
+    text-align:center;
+    margin-top:100px;
+    font-family:Arial;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color:white;
+}
+button{
+    padding:15px 25px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+#buton1{
+    background-color:#ffffff;
+    color:#ff4e50;
+}
+#buton2{
+    background-color:#ff4e50;
+    color:white;
+}
+</style>
+</head>
+<body>
+
+<h1>Bu internet sitesi NURCAN kankam için DAVUT tarafından özel yazıldı 💖</h1>
+
+<button id="buton1" onclick="buyut1()">Ben de seni merak ediyordum 😌</button>
+<button id="buton2" onclick="buyut2()">Ben seni merak etmiyorum 😏</button>
+
+<script>
+let size1 = 18;
+let size2 = 18;
+
+function buyut1(){
+    size1 += 5;
+    document.getElementById("buton1").style.fontSize = size1 + "px";
+}
+
+function buyut2(){
+    size2 += 5;
+    document.getElementById("buton2").style.fontSize = size2 + "px";
+}
+</script>
+
+</body>
+</html>
